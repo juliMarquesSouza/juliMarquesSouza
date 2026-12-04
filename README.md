@@ -70,10 +70,9 @@ const juliana = {
 ## 📊 GitHub
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=juliMarquesSouza&theme=dracula" alt="Resumo do perfil" width="100%" />
+  <img src="./assets/stats.svg" alt="Estatísticas do GitHub" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=juliMarquesSouza&theme=dracula" alt="Linguagens por repositório" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=juliMarquesSouza&theme=dracula" alt="Linguagens por commit" width="49%" />
+  <img src="./assets/linguagens.svg" alt="Linguagens mais usadas" width="100%" />
 </p>
