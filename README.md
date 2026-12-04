@@ -70,10 +70,10 @@ const juliana = {
 ## 📊 GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=juliMarquesSouza&show_icons=true&hide_border=true&locale=pt-br&bg_color=111020&title_color=c4b5fd&icon_color=a78bfa&text_color=ddd6fe" alt="Estatísticas" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=juliMarquesSouza&layout=compact&hide_border=true&locale=pt-br&bg_color=111020&title_color=c4b5fd&text_color=ddd6fe" alt="Linguagens" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=juliMarquesSouza&theme=dracula" alt="Resumo do perfil" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=juliMarquesSouza&bg_color=111020&color=c4b5fd&line=7c3aed&point=ddd6fe&area=true&area_color=7c3aed&hide_border=true" alt="Gráfico de contribuições" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=juliMarquesSouza&theme=dracula" alt="Linguagens por repositório" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=juliMarquesSouza&theme=dracula" alt="Linguagens por commit" width="49%" />
 </p>
