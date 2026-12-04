@@ -3,6 +3,9 @@ import json, os, re, urllib.request
 from datetime import date, timedelta
 
 USER = "juliMarquesSouza"
+# Total real do perfil (inclui privadas). Deixe None para usar só as públicas.
+CONTRIB_TOTAL = 645
+MOBILE = ["React Native", "Expo", "React Navigation", "TypeScript", "APIs REST", "Lojas (Play/App Store)"]
 OUT = os.path.join(os.path.dirname(__file__), "..", "assets")
 BG, PANEL, DARK, M, P, L, W = "#111020", "#1a1830", "#211d3a", "#7c3aed", "#a78bfa", "#c4b5fd", "#ddd6fe"
 LEVELS = ["#211d3a", "#4c1d95", "#6d28d9", "#8b5cf6", "#c4b5fd"]
@@ -56,7 +59,7 @@ def frame(w, h, title, body):
 MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"]
 
 def stats_card(user, repos, days):
-    total = sum(c for c, _ in days.values())
+    total = CONTRIB_TOTAL or sum(c for c, _ in days.values())
     cur, best = streaks(days)
     stars = sum(r["stargazers_count"] for r in repos)
     items = [("Contribuições", total), ("Repositórios", user["public_repos"]),
@@ -98,7 +101,18 @@ def langs_card(repos):
         body += f'<text x="{x}" y="{y+10}" fill="{W}" font-size="13">{k}</text><text x="{x+418}" y="{y+10}" fill="{P}" font-size="13" text-anchor="end">{pct:.1f}%</text>'
         for b in range(20):
             body += f'<rect x="{x + b*21}" y="{y+18}" width="18" height="10" fill="{cols[i] if b < blocks else DARK}"/>'
-    return frame(950, 200, "Linguagens mais usadas", body)
+    y0 = 60 + 3 * 44 + 14
+    body += f'<rect x="30" y="{y0}" width="8" height="8" fill="{P}"/><rect x="38" y="{y0-4}" width="8" height="8" fill="{L}"/>'
+    body += f'<text x="56" y="{y0+8}" fill="{L}" font-size="16">Stack mobile</text>'
+    x = 30
+    for t in MOBILE:
+        w = len(t) * 8 + 24
+        body += (f'<rect x="{x}" y="{y0+22}" width="{w}" height="28" fill="{DARK}"/>'
+                 f'<rect x="{x}" y="{y0+22}" width="{w}" height="4" fill="{M}"/>'
+                 f'<rect x="{x}" y="{y0+46}" width="{w}" height="4" fill="#4c1d95"/>'
+                 f'<text x="{x+12}" y="{y0+42}" fill="{W}" font-size="13">{t}</text>')
+        x += w + 10
+    return frame(950, y0 + 76, "Linguagens mais usadas", body)
 
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
