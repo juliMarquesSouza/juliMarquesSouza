@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://portfolio-front-nine-dusky.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-c4b5fd?style=for-the-badge&logo=vercel&logoColor=111020" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/juliana-msouza"><img src="https://img.shields.io/badge/LinkedIn-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:ju.marquess2023@gmail.com"><img src="https://img.shields.io/badge/E--mail-a78bfa?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
   <img src="https://img.shields.io/badge/Manaus%2C%20AM-211d3a?style=for-the-badge&logo=googlemaps&logoColor=c4b5fd" alt="Manaus, AM">
@@ -12,7 +13,9 @@
 
 ## 💜 Sobre mim
 
-Sou **desenvolvedora Front-End e Mobile** e crio interfaces responsivas, apps e sistemas com foco na experiência de quem usa. Trabalho com **Vue.js, Angular, React e React Native**, sempre integrando com APIs REST e escrevendo código limpo e fácil de manter. Curso **Análise e Desenvolvimento de Sistemas**.
+Sou **desenvolvedora Front-End e Mobile** e crio interfaces responsivas, apps e sistemas com foco na experiência de quem usa. Trabalho com **Vue.js, Angular, React e React Native**, sempre integrando com APIs REST e escrevendo código limpo e fácil de manter. Sou formada em **Análise e Desenvolvimento de Sistemas**.
+
+🌐 Veja meus projetos no **[portfólio](https://portfolio-front-nine-dusky.vercel.app)**.
 
 ```ts
 const juliana = {
