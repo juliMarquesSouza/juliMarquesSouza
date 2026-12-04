@@ -70,9 +70,9 @@ const juliana = {
 ## 📊 GitHub
 
 <p align="center">
-  <img src="./assets/stats.svg?v=2" alt="Estatísticas do GitHub" width="100%" />
+  <img src="./assets/estatisticas.svg" alt="Estatísticas do GitHub" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/linguagens.svg?v=2" alt="Linguagens mais usadas" width="100%" />
+  <img src="./assets/linguagens-mobile.svg" alt="Linguagens mais usadas" width="100%" />
 </p>

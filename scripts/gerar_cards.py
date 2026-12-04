@@ -119,6 +119,6 @@ if __name__ == "__main__":
     user = get(f"https://api.github.com/users/{USER}")
     repos = [r for r in get(f"https://api.github.com/users/{USER}/repos?per_page=100") if not r["fork"]]
     days = contributions()
-    open(os.path.join(OUT, "stats.svg"), "w").write(stats_card(user, repos, days))
-    open(os.path.join(OUT, "linguagens.svg"), "w").write(langs_card(repos))
+    open(os.path.join(OUT, "estatisticas.svg"), "w").write(stats_card(user, repos, days))
+    open(os.path.join(OUT, "linguagens-mobile.svg"), "w").write(langs_card(repos))
     print("ok")
